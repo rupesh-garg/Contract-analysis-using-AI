@@ -2,6 +2,10 @@
 
 An AI-powered web application for analyzing and reviewing legal contracts. Upload a PDF contract to extract text and receive automated AI-driven analysis powered by Google Gemini.
 
+## Branches
+
+- **`main` (Current):** Cloud API key version powered by the **Google Gemini API** (requires a `GEMINI_API_KEY`).
+- **`ollama`:** Local LLM version powered by **Ollama** (runs locally with no external API key required).
 ## Tech Stack
 
 - **Backend:** Python, FastAPI, Uvicorn, Google GenAI (`google-genai`), `pypdf`, `python-dotenv`
