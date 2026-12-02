@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Node / Next.js artifacts
+node_modules/
+.next/
+out/
+.env*.local
